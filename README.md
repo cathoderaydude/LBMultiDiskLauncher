@@ -1,5 +1,7 @@
 # Launchbox Multi-Disk Launcher Plugin
 
+![Screenshot](https://github.com/cathoderaydude/LBMultiDiskLauncher/blob/master/images/example.png)
+
 With all of it's fantastic functionality, Launchbox is missing a few features that make it difficult to use it with emulators for old computer systems.
 
 First is the ability to launch an emulator while passing *two* image files as parameters. Particularly on Japanese home computers like the PC88, many games simply require you to insert two discs to play, and Launchbox can't pass more than one at a time. You can hardcode a custom commandline for each and every single game to fix this, of course, but that's pretty tedious.
@@ -45,3 +47,11 @@ For each game that you wish to have multi-disk support, you simply need to defin
 **If not,** all you need to do is click "Add Application" and enter a name, a path to the second disk image, and then set the "Disk number" on the Metadata tab to 2.
 
 That's all there is to it. You should now be able to launch the game, and your emulator will receive both image files.
+
+# Troubleshooting
+
+I haven't run into any issues yet, but be aware of these things:
+
+1. This functions by overwriting the "Custom command line" value in a game's metadata right before launching it. It's supposed to set that _back_ to whatever it was after the game launches, but if something goes wrong, that might not happen and you could end up with junk in that field.
+2. If a game really DOES require a custom command line, that won't work because the plugin ignores any existing data in that field. This is something I could fix if anyone needs it to work, but I can't imagine a scenario where it would come up.
+3. If you suspect the plugin is causing problems, you can go in and uncheck Enable on the emulator and it will revert to standard LB launching.
