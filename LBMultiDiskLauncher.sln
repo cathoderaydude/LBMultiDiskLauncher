@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LBMultiDiskLauncher", "LBMultiDiskLauncher\LBMultiDiskLauncher.csproj", "{601D1406-E8FD-4E14-ABF2-4748C1A00CF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LBMultiDiskLauncherTestApp", "LBMultiDiskLauncherTestApp\LBMultiDiskLauncherTestApp.csproj", "{65FC336A-EC32-4678-6000-9DAC4413208E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{601D1406-E8FD-4E14-ABF2-4748C1A00CF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{601D1406-E8FD-4E14-ABF2-4748C1A00CF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{601D1406-E8FD-4E14-ABF2-4748C1A00CF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{601D1406-E8FD-4E14-ABF2-4748C1A00CF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65FC336A-EC32-4678-6000-9DAC4413208E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65FC336A-EC32-4678-6000-9DAC4413208E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65FC336A-EC32-4678-6000-9DAC4413208E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65FC336A-EC32-4678-6000-9DAC4413208E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {40EACB03-EDE9-442E-96F7-FFF13C7BBFF1}
+	EndGlobalSection
+EndGlobal
