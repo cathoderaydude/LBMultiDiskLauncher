@@ -122,21 +122,17 @@ namespace LBMultiDiskLauncher
             // If we got this far, then either tape logic is not enabled or no tape was passed.
             // Now we apply disk logic.
 
-            // Check to see if there's a two-disk set defined for this game.
-            // If there are two disk 1s or 2s undefined behavior will result.
-            IAdditionalApplication? disk1 = null;
+            // Check to see if there's a second disk defined for this game.
             IAdditionalApplication? disk2 = null;
             IAdditionalApplication[] ia = game.GetAllAdditionalApplications();
             foreach (var a in ia)
             {
-                if (a.Disc == 1)
-                    disk1 = a;
                 if (a.Disc == 2)
                     disk2 = a;
             }
 
-            // Did we find two disks?
-            if (disk1 != null && disk2 != null)
+            // Did we find a second disk?
+            if (disk2 != null)
             {
                 // Yes, so we need to generate a two-disk command line.
                 // Check if we're doing prefixes
