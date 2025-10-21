@@ -306,9 +306,9 @@
             label4.AutoSize = true;
             label4.Location = new Point(17, 22);
             label4.Name = "label4";
-            label4.Size = new Size(107, 15);
+            label4.Size = new Size(112, 15);
             label4.TabIndex = 11;
-            label4.Text = "Tape file extension:";
+            label4.Text = "Tape file extensions:";
             // 
             // label7
             // 

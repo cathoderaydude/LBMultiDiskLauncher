@@ -4,7 +4,7 @@ With all of it's fantastic functionality, Launchbox is missing a few features th
 
 First is the ability to launch an emulator while passing *two* image files as parameters. Particularly on Japanese home computers like the PC88, many games simply require you to insert two discs to play, and Launchbox can't pass more than one at a time. You can hardcode a custom commandline for each and every single game to fix this, of course, but that's pretty tedious.
 
-Second is the ability to call an emulator two different ways depending on whether you're loading a disk or a tape. Many emulators expect "-tape" or "-disk" on the command line, and the only way to achieve this in Launchbox is by creating two separate emulator entries.
+Second is the ability to call an emulator two different ways depending on whether you're loading a disk or a tape. Some emulators expect "-tape" or "-disk" on the command line, and the only way to achieve this in Launchbox is by creating two separate emulator entries and splitting your library by format.
 
 Multi-Disk Launcher solves both of these issues with a minimum of configuration.
 
@@ -26,7 +26,7 @@ Simply add the emulators as normal, including any custom commandline parameters 
 
 Once that's done, go to `Tools > Multi-Disk Launcher...`, locate the emulator you wish to configure and click on it.
 
-Check the Enable box in the upper right, then:
+Check the **Enable** box in the upper right, then:
 
 **If the emulator simply requires two disks to be passed on the commandline:** Checking Enable is enough.
 

@@ -237,7 +237,16 @@ namespace LBMultiDiskLauncher
             if (txtTapeExt.Text.Length > 0)
             {
                 // Yeah; generate an example
-                SampleFile = $"D:\\PC88\\Astalon.{txtTapeExt.Text.Replace(".", "")}";
+
+                string tapeext = txtTapeExt.Text;
+                // If there are multiple tape extensions, use the first one.
+                string[] splittapes = txtTapeExt.Text.Split(",");
+                if (splittapes.Length > 0)
+                {
+                    tapeext = splittapes[0];
+                }
+
+                SampleFile = $"D:\\PC88\\Astalon.{tapeext.Replace(".", "")}";
                 SampleText = new List<string>();
                 SampleText.Add($"\"{SelectedEmu.ApplicationPath}\"");
                 SampleText.Add(SelectedEmu.CommandLine);

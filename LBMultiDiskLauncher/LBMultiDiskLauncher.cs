@@ -111,7 +111,24 @@ namespace LBMultiDiskLauncher
             if (SelectedMD.TapeExtension != "")
             {
                 // Yes, we are. Was a tape file passed?
-                if (game.ApplicationPath.Contains("." + SelectedMD.TapeExtension.Replace(".",""), StringComparison.InvariantCultureIgnoreCase))
+                bool TapeExtFound = false;
+                if (SelectedMD.TapeExtension.Split(",").Length > 0)
+                {
+                    foreach(string ext in SelectedMD.TapeExtension.Split(","))
+                    {
+                        if (game.ApplicationPath.Contains("." + ext.Replace(".", ""), StringComparison.InvariantCultureIgnoreCase))
+                        {
+                            TapeExtFound = true;
+                        }
+                    }
+                } else
+                {
+                    if (game.ApplicationPath.Contains("." + SelectedMD.TapeExtension.Replace(".", ""), StringComparison.InvariantCultureIgnoreCase))
+                    {
+                        TapeExtFound = true;
+                    }
+                }
+                if (TapeExtFound)
                 {
                     // Yes, it was. Apply tape logic.
                     game.CommandLine = $"{emulator.CommandLine} {SelectedMD.TapePrefix} %romfile%";
