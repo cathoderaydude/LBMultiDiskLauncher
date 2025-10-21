@@ -32,7 +32,7 @@ Check the **Enable** box in the upper right, then:
 
 **If the emulator needs a flag before each disk, like -disk1 and -disk2:** Fill in the "Disk prefix" fields.
 
-**If you are going to be using a mix of disks and tapes:** Fill in the tape extension field (with e.g. `.t88`) and the tape prefix field (with e.g. `-tape`)
+**If you are going to be using a mix of disks and tapes:** Fill in the tape extension field (with e.g. `.t88`) and the tape prefix field (with e.g. `-tape`). If your emulator supports multiple tape formats (e.g. t64/tap) then separate them by commas: `.t64,.tap`
 
 Close the window when done. Now you can move on to setting up games.
 
